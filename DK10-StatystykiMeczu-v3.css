@@ -1,0 +1,24 @@
+
+/* K10 v3 — oryginalny panel statystyk meczu: tylko kolory.
+   Bez baneru, sponsorów, dodawanych nagłówków, nowych wymiarów i fontów. */
+body:has(.stats_article):not(:has(#score_table)){
+ background-color:#101b28!important;color:#e5edf2!important;
+}
+body:has(.stats_article):not(:has(#score_table)) #header{
+ background-color:#203447!important;color:#f0f3f5!important;border-color:#485c6a!important;
+}
+.stats_article{background-color:#101b28!important;color:#e5edf2!important}
+.stats_article::before{content:none!important;display:none!important;background:none!important}
+.stats_article #title{color:#c5dfe3!important}
+.stats_article .name_table{background-color:#203447!important;color:#f0f3f5!important;border-color:#485c6a!important}
+.stats_article .name_table .p_name{color:#f0f3f5!important}
+.stats_article .title_table,.stats_article .title_table td,.stats_article .subtitle{
+ background-color:#243c4f!important;color:#d4e4e9!important;
+}
+.stats_article .stats_table{background-color:#182a3a!important;color:#e5edf2!important}
+.stats_article .stats_table :is(td,th){border-color:#485c6a!important}
+.stats_article .stats_table :is(.left,.right){background-color:#203447!important;color:#e7edf1!important}
+.stats_article .stats_table .center{background-color:#101b28!important;color:#b9c9d4!important}
+.stats_article .stats_table tr:nth-child(even) :is(.left,.right){background-color:#273d4e!important}
+.stats_article :is(.score,.first9,.ton80,.highout,.best) :is(.left,.right){color:#a7d2d7!important}
+.stats_article .tab_active{background-color:#385665!important;color:#f0f3f5!important}
